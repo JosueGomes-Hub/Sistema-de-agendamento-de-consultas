@@ -5,6 +5,7 @@ Projeto de exemplo desenvolvido em Java com Spring Boot para gerenciar um sistem
 ## Visão geral
 
 Este projeto expõe uma API REST que permite:
+
 - criar consultas
 - listar todas as consultas
 - buscar uma consulta por ID
